@@ -1,3 +1,8 @@
+---
+layout: portfolio
+title: Ai Policy Eye Tracking
+---
+
 # AI Policy Comprehension and Eye Tracking
 **Status:** Research proposal; not a completed empirical study.
 
