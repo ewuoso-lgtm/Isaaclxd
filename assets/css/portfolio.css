@@ -60,7 +60,8 @@ nav a {
   font-weight: 650;
   text-decoration: none;
 }
-nav a:hover, nav a:focus-visible {
+nav a:hover, nav a:focus-visible,
+nav a[aria-current="page"] {
   background: var(--teal);
   color: var(--charcoal);
 }
@@ -89,6 +90,37 @@ a:hover { color: var(--charcoal); text-decoration-thickness: 2px; }
 a:focus-visible { outline: 3px solid var(--charcoal); outline-offset: 3px; }
 
 p, li { max-width: 76ch; }
+
+.section-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0 2rem;
+}
+.section-link-card {
+  display: flex;
+  min-height: 145px;
+  flex-direction: column;
+  gap: .35rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--teal);
+  border-radius: .8rem;
+  background: var(--cream);
+  box-shadow: 0 8px 24px rgb(44 42 41 / 6%);
+  color: var(--charcoal);
+  text-decoration: none;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.section-link-card strong { color: #F16521; font-size: 1.25rem; }
+.section-link-card span { color: var(--charcoal); }
+.section-link-card:hover {
+  color: var(--charcoal);
+  box-shadow: 0 12px 28px rgb(44 42 41 / 12%);
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
 blockquote {
   margin: 1.5rem 0;
   padding: 1rem 1.3rem;
@@ -118,10 +150,12 @@ hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--border); }
   nav { gap: .25rem; }
   nav a { padding: .4rem .55rem; }
   .page-content { width: min(100% - 2rem, var(--page-width)); padding-top: 1.6rem; }
+  .section-links { grid-template-columns: 1fr; }
   .site-footer { flex-direction: column; }
   table { display: block; overflow-x: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .section-link-card { transition: none; }
 }
