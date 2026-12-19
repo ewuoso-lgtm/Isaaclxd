@@ -4,9 +4,9 @@
 
 I work at the intersection of learning experience design, user experience research, multimodal communication, and educational technology. My work explores how people understand information, interact with digital environments, and learn through thoughtfully designed experiences.
 
-**Explore the live portfolio:** [Home](https://isaac-lxd-isaac26.vercel.app/) · [Learn](https://isaac-lxd-isaac26.vercel.app/learn/) · [Experience](https://isaac-lxd-isaac26.vercel.app/experience/) · [Design](https://isaac-lxd-isaac26.vercel.app/design/)
+**Explore the live portfolio:** [Home](https://isaac-lxd-isaac26.vercel.app/) · [Learn](https://isaac-lxd-isaac26.vercel.app/learn/) · [Experience](https://isaac-lxd-isaac26.vercel.app/experience/) · [Design](https://isaac-lxd-isaac26.vercel.app/design/) · [Connect](https://isaac-lxd-isaac26.vercel.app/connect/)
 
-The live portfolio is organized into separate pages for Home, Learn, Experience, and Design. Each page shares the same navigation and visual style.
+The live portfolio is organized into separate pages for Home, Learn, Experience, Design, and Connect. Each page shares the same navigation and visual style.
 
 > **Portfolio status:** This repository is a starter template. Replace bracketed placeholders, add evidence, and distinguish completed projects from work in progress.
 
