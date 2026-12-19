@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ site.description | escape }}">
+    <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="brand-name">Isaac Ewuoso</span>
+        <span class="brand-role">Learning Experience Designer · UX Researcher</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}#home">Home</a>
+        <a href="{{ '/' | relative_url }}#learn">Learn</a>
+        <a href="{{ '/' | relative_url }}#experience">Experience</a>
+        <a href="{{ '/' | relative_url }}#design">Design</a>
+      </nav>
+    </header>
+    <main id="main" class="page-content">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <span>Isaac Ewuoso · Learning Experience Design · UX Research</span>
+      <a href="https://github.com/ewuoso-lgtm/Isaaclxd">View this portfolio on GitHub</a>
+    </footer>
+  </body>
+</html>
