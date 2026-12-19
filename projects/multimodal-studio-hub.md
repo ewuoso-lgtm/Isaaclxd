@@ -1,3 +1,8 @@
+---
+layout: portfolio
+title: Multimodal Studio Hub
+---
+
 # Multimodal Studio Hub
 **Status:** Prototype / development (verify)
 
