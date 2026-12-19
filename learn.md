@@ -8,11 +8,15 @@ permalink: /learn/
 
 ## Education and Professional Development
 
+{% include image-placeholder.html suggestion="A learning environment, professional development event, or verified credential collection." %}
+
 - **Doctoral study:** Rhetoric and Professional Communication / Human–Computer Interaction, Iowa State University (in progress)
 - **Certificates and badges:** Add only verified credentials with issuer, issue date, and credential link.
 - **Presentations and Conferences**
 
 ## Technical Skills
+
+{% include image-placeholder.html suggestion="A simple visual map of research, learning design, and prototyping tools." %}
 
 | Area | Methods and tools to document |
 | --- | --- |

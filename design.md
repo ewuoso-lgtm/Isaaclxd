@@ -8,6 +8,8 @@ permalink: /design/
 
 ## Featured Projects
 
+{% include image-placeholder.html suggestion="A visual overview or collage of selected design and research projects." %}
+
 ### 1. Multimodal Studio Hub | Learning Experience Design
 
 **Status:** Prototype / development; update as appropriate.  
@@ -47,6 +49,8 @@ permalink: /design/
 **Artifacts to add:** Live demo, screenshots, code repository, and short walkthrough video.
 
 ## How I Work
+
+{% include image-placeholder.html suggestion="A process diagram showing Discover, Define, Design, Evaluate, and Iterate." %}
 
 **Discover → Define → Design → Evaluate → Iterate**
 

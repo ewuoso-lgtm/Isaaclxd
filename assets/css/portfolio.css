@@ -187,3 +187,43 @@ hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--border); }
   html { scroll-behavior: auto; }
   .section-link-card { transition: none; }
 }
+
+.image-placeholder {
+  width: min(100%, 58rem);
+  margin: 1.35rem 0 1.75rem;
+}
+.image-placeholder__frame {
+  display: grid;
+  min-height: 12rem;
+  aspect-ratio: 16 / 9;
+  place-items: center;
+  overflow: hidden;
+  border: 2px dashed var(--teal-ink);
+  border-radius: .9rem;
+  background: linear-gradient(135deg, var(--cream), var(--white));
+  color: var(--charcoal);
+}
+.image-placeholder__frame span {
+  padding: .5rem .85rem;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 88%);
+  color: #F16521;
+  font-weight: 700;
+  letter-spacing: .035em;
+}
+.image-placeholder figcaption {
+  margin-top: .55rem;
+  color: var(--charcoal);
+  font-size: .92rem;
+}
+.image-placeholder__instruction {
+  display: block;
+  color: var(--teal-ink);
+  font-size: .82rem;
+}
+@media (max-width: 700px) {
+  .image-placeholder__frame {
+    min-height: 10rem;
+    aspect-ratio: 4 / 3;
+  }
+}
