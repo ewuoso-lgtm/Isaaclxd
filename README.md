@@ -29,7 +29,7 @@ I am a doctoral student working across rhetoric and professional communication a
 ### Education and Professional Development
 - **Doctoral study:** Rhetoric and Professional Communication / Human–Computer Interaction, Iowa State University (in progress)
 - **Certificates and badges:** Add only verified credentials with issuer, issue date, and credential link.
-- Presentations and Conferences
+- **Presentations and Conferences**
 
 ### Technical Skills
 | Area | Methods and tools to document |
