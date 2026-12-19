@@ -1,3 +1,8 @@
+---
+layout: portfolio
+title: Policies Procedures
+---
+
 # Policies and Procedures: Information Design
 **Status:** Case-study template
 
