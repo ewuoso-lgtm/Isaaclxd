@@ -121,6 +121,34 @@ p, li { max-width: 76ch; }
   transform: translateY(-2px);
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin: 1.75rem 0;
+}
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.9rem;
+  padding: .65rem 1rem;
+  border: 2px solid var(--teal-ink);
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--charcoal);
+  text-decoration: none;
+}
+.contact-link:hover {
+  background: var(--teal);
+  color: var(--charcoal);
+  text-decoration: none;
+}
+.contact-link:focus-visible {
+  outline: 3px solid var(--charcoal);
+  outline-offset: 3px;
+}
+
 blockquote {
   margin: 1.5rem 0;
   padding: 1rem 1.3rem;
