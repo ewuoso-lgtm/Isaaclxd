@@ -78,6 +78,7 @@ h2 {
   margin-top: 3rem;
   padding-bottom: .45rem;
   border-bottom: 2px solid var(--teal);
+  color: #F16521;
   font-size: clamp(1.65rem, 3vw, 2.25rem);
 }
 h3 { margin-top: 2rem; font-size: 1.35rem; }
