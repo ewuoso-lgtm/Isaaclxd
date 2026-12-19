@@ -15,10 +15,10 @@
         <span class="brand-role">Learning Experience Designer · UX Researcher</span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="{{ '/' | relative_url }}#home">Home</a>
-        <a href="{{ '/' | relative_url }}#learn">Learn</a>
-        <a href="{{ '/' | relative_url }}#experience">Experience</a>
-        <a href="{{ '/' | relative_url }}#design">Design</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/learn/' | relative_url }}"{% if page.url == '/learn/' %} aria-current="page"{% endif %}>Learn</a>
+        <a href="{{ '/experience/' | relative_url }}"{% if page.url == '/experience/' %} aria-current="page"{% endif %}>Experience</a>
+        <a href="{{ '/design/' | relative_url }}"{% if page.url == '/design/' %} aria-current="page"{% endif %}>Design</a>
       </nav>
     </header>
     <main id="main" class="page-content">
