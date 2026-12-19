@@ -1,7 +1,46 @@
 ---
 layout: portfolio
 title: Home
+permalink: /
 ---
 
-{% capture portfolio_content %}{% include_relative README.md %}{% endcapture %}
-{{ portfolio_content | replace: '.md)', '.html)' | markdownify }}
+# Isaac Ewuoso | Learning Experience Designer & UX Researcher
+
+**Designing accessible, research-informed learning experiences.**
+
+I work at the intersection of learning experience design, user experience research, multimodal communication, and educational technology. My work explores how people understand information, interact with digital environments, and learn through thoughtfully designed experiences.
+
+## About Me
+
+I am a doctoral student working across rhetoric and professional communication and human–computer interaction at Iowa State University. My interests include user-centered research, instructional design, multimodal learning, usability, and accessible communication.
+
+**What I do:** Instruction · UX research · Learning experience design · Instructional materials · Proposal writing
+
+## Areas of Interest
+
+- Learning experience design and educational technology
+- User experience research, usability testing, and accessibility
+- Eye tracking, cognitive load, and visual attention
+- Multimodal composing and AI-supported learning
+- Clear policies, procedures, and instructional communication
+
+## Explore the Portfolio
+
+<div class="section-links">
+  <a class="section-link-card" href="{{ '/learn/' | relative_url }}">
+    <strong>Learn</strong>
+    <span>Education, professional development, and technical skills.</span>
+  </a>
+  <a class="section-link-card" href="{{ '/experience/' | relative_url }}">
+    <strong>Experience</strong>
+    <span>Roles, contributions, and selected professional artifacts.</span>
+  </a>
+  <a class="section-link-card" href="{{ '/design/' | relative_url }}">
+    <strong>Design</strong>
+    <span>Featured projects, case studies, and design process.</span>
+  </a>
+</div>
+
+## Connect
+
+[LinkedIn](YOUR_LINKEDIN_URL) · [YouTube](YOUR_YOUTUBE_URL) · [CV](YOUR_CV_URL)
