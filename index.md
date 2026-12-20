@@ -24,13 +24,20 @@ I work at the intersection of learning experience design, user experience resear
 
 ## Areas of Interest
 
-{% include image-placeholder.html suggestion="A visual overview of learning design, UX research, multimodal work, and education technology." %}
-
-- Learning experience design and educational technology
-- User experience research, usability testing, and accessibility
-- Eye tracking, cognitive load, and visual attention
-- Multimodal composing and AI-supported learning
-- Clear policies, procedures, and instructional communication
+<div class="areas-interest">
+  <div class="areas-interest__copy">
+    <ul>
+      <li>Learning experience design and educational technology</li>
+      <li>User experience research, usability testing, and accessibility</li>
+      <li>Eye tracking, cognitive load, and visual attention</li>
+      <li>Multimodal composing and AI-supported learning</li>
+      <li>Clear policies, procedures, and instructional communication</li>
+    </ul>
+  </div>
+  <div class="areas-interest__media">
+    {% include image-placeholder.html suggestion="A visual overview of learning design, UX research, multimodal work, and education technology." %}
+  </div>
+</div>
 
 ## Explore the Portfolio
 
