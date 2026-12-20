@@ -8,7 +8,9 @@ permalink: /connect/
 
 I'm particularly interested in connecting with individuals and organizations working in:
 
-{% include image-placeholder.html suggestion="A collaborative image representing learning experience design, UX research, AI and education, or interdisciplinary work." %}
+<div class="learn-image-grid learn-image-grid--single">
+  {% include image-placeholder.html suggestion="A collaborative image representing learning experience design, UX research, AI and education, or interdisciplinary work." %}
+</div>
 
 - **Learning Experience Design:** Designing accessible, engaging, and learner-centered educational experiences.
 - **UX Research:** Investigating how people interact with digital tools, platforms, and learning environments.
