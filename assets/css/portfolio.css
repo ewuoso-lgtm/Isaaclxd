@@ -305,3 +305,94 @@ hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--border); }
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+/* Conferences & Scholarly Engagement */
+.conference-map {
+  position: relative;
+  min-height: 30rem;
+  margin: 1.25rem 0 .75rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: .9rem;
+  background: var(--cream);
+  box-shadow: 0 8px 24px rgb(44 42 41 / 6%);
+}
+.conference-map__fallback {
+  padding: 1rem;
+  color: var(--charcoal);
+}
+.conference-map__status {
+  margin: .5rem 0 1.5rem;
+  color: var(--teal-ink);
+  font-size: .95rem;
+}
+.conference-map .leaflet-container {
+  min-height: 30rem;
+  font: inherit;
+  z-index: 0;
+}
+.conference-map .leaflet-control-attribution {
+  font-size: .72rem;
+}
+.conference-list {
+  display: grid;
+  gap: 1rem;
+}
+.conference-empty {
+  padding: 1rem 1.2rem;
+  border-left: 4px solid var(--teal);
+  border-radius: 0 .65rem .65rem 0;
+  background: var(--cream);
+}
+.conference-entry {
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--teal);
+  border-radius: .75rem;
+  background: var(--cream);
+}
+.conference-entry h3 {
+  margin: .1rem 0 .75rem;
+  color: var(--charcoal);
+}
+.conference-entry__details {
+  display: grid;
+  grid-template-columns: minmax(7rem, .25fr) 1fr;
+  gap: .25rem .75rem;
+  margin: 0;
+}
+.conference-entry__details dt {
+  font-weight: 700;
+}
+.conference-entry__details dd {
+  margin: 0;
+}
+.conference-entry__materials-link {
+  display: inline-block;
+  margin-top: .75rem;
+  font-weight: 650;
+}
+.conference-entry__location {
+  margin: -.35rem 0 .7rem;
+}
+.conference-materials-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.conference-materials-list__type {
+  font-weight: 650;
+}
+@media (max-width: 700px) {
+  .conference-map,
+  .conference-map .leaflet-container {
+    min-height: 22rem;
+  }
+  .conference-entry__details {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .conference-entry__details dd {
+    margin-bottom: .5rem;
+  }
+}
