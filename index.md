@@ -12,11 +12,15 @@ I work at the intersection of learning experience design, user experience resear
 
 ## About Me
 
-{% include image-placeholder.html suggestion="A professional portrait or a welcoming view of your learning and research workspace." %}
-
-I am a doctoral student working across rhetoric and professional communication and human–computer interaction at Iowa State University. My interests include user-centered research, instructional design, multimodal learning, usability, and accessible communication.
-
-**What I do:** Instruction · UX research · Learning experience design · Instructional materials · Proposal writing
+<div class="about-intro">
+  <div class="about-intro__copy">
+    <p>I am a doctoral student working across rhetoric and professional communication and human–computer interaction at Iowa State University. My interests include user-centered research, instructional design, multimodal learning, usability, and accessible communication.</p>
+    <p><strong>What I do:</strong> Instruction · UX research · Learning experience design · Instructional materials · Proposal writing</p>
+  </div>
+  <div class="about-intro__media">
+    {% include image-placeholder.html suggestion="A professional portrait or a welcoming view of your learning and research workspace." %}
+  </div>
+</div>
 
 ## Areas of Interest
 

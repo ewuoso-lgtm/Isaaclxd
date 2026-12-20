@@ -121,6 +121,29 @@ p, li { max-width: 76ch; }
   transform: translateY(-2px);
 }
 
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  align-items: center;
+  gap: 2rem;
+  margin: 1.25rem 0 2rem;
+}
+.about-intro__copy p { max-width: 76ch; }
+.about-intro__media .image-placeholder {
+  width: 100%;
+  max-width: 29rem;
+  margin: 0 0 0 auto;
+}
+@media (max-width: 700px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+    gap: .75rem;
+  }
+  .about-intro__media .image-placeholder {
+    margin: 0;
+  }
+}
+
 .contact-actions {
   display: flex;
   flex-wrap: wrap;
