@@ -4,7 +4,7 @@
   const recordsNode = document.getElementById("conference-records");
   const mapNode = document.getElementById("conference-map");
   const statusNode = document.getElementById("conference-map-status");
-  const participationNode = document.getElementById("conference-participation");
+  const participationNode = document.getElementById("conference-participation-list");
   const materialsNode = document.getElementById("conference-materials");
   if (!recordsNode || !mapNode || !participationNode || !materialsNode) return;
 

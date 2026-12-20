@@ -23,7 +23,7 @@ Explore conference locations on the map. Select a marker to view conference deta
 
 ## Conference Participation
 
-<div id="conference-participation" class="conference-list">
+<div id="conference-participation-list" class="conference-list">
   <p class="conference-empty">Conference participation details will appear here when records are added.</p>
 </div>
 
