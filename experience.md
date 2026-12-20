@@ -8,7 +8,9 @@ permalink: /experience/
 
 ## Roles and Contributions
 
-{% include image-placeholder.html suggestion="A collaborative teaching, research, or design setting that represents your work." %}
+<div class="learn-image-grid learn-image-grid--single">
+  {% include image-placeholder.html suggestion="A collaborative teaching, research, or design setting that represents your work." %}
+</div>
 
 **Instructor**  
 Developing syllabi, assignments, rubrics, and instructional materials; supporting student learning and feedback.
@@ -24,7 +26,9 @@ Framing problems, research questions, methods, expected contributions, and evalu
 
 ## Selected Artifacts
 
-{% include image-placeholder.html suggestion="A preview of a selected syllabus, instructional resource, or research artifact." %}
+<div class="learn-image-grid learn-image-grid--single">
+  {% include image-placeholder.html suggestion="A preview of a selected syllabus, instructional resource, or research artifact." %}
+</div>
 
 - [Curriculum vitae](YOUR_CV_URL)
 - [Sample syllabus](YOUR_SYLLABUS_URL)
