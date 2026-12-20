@@ -42,7 +42,9 @@ Add only verified credentials with issuer, issue date, and credential link.
 
 ## Technical Skills
 
-{% include image-placeholder.html suggestion="A simple visual map of research, learning design, and prototyping tools." %}
+<div class="learn-image-grid learn-image-grid--single">
+  {% include image-placeholder.html suggestion="A simple visual map of research, learning design, and prototyping tools." %}
+</div>
 
 | Area | Methods and tools to document |
 | --- | --- |
