@@ -396,3 +396,22 @@ hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--border); }
     margin-bottom: .5rem;
   }
 }
+
+/* Conference image placeholders use the same compact grid as Learn. */
+.conference-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.25rem;
+  margin: 1rem 0 2rem;
+}
+.conference-image-grid .image-placeholder {
+  width: 100%;
+  max-width: 34.8rem;
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .conference-image-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

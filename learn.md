@@ -29,16 +29,6 @@ Add only verified credentials with issuer, issue date, and credential link.
   {% include image-placeholder.html suggestion="Certificate or badge 6: add the credential image with its title and issuer." %}
 </div>
 
-### Presentations and Conferences
-
-<div class="learn-image-grid">
-  {% include image-placeholder.html suggestion="Presentation or conference 1: add a talk, poster, program, or event image." %}
-  {% include image-placeholder.html suggestion="Presentation or conference 2: add a talk, poster, program, or event image." %}
-  {% include image-placeholder.html suggestion="Presentation or conference 3: add a talk, poster, program, or event image." %}
-  {% include image-placeholder.html suggestion="Presentation or conference 4: add a talk, poster, program, or event image." %}
-  {% include image-placeholder.html suggestion="Presentation or conference 5: add a talk, poster, program, or event image." %}
-  {% include image-placeholder.html suggestion="Presentation or conference 6: add a talk, poster, program, or event image." %}
-</div>
 
 ## Technical Skills
 

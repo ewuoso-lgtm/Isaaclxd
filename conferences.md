@@ -27,6 +27,20 @@ Explore conference locations on the map. Select a marker to view the conference 
   <p class="conference-empty">Conference participation details will appear here when records are added.</p>
 </div>
 
+### Conference Images
+
+<div class="conference-image-grid">
+  {% include image-placeholder.html suggestion="Association for Business Communication (ABC), Long Beach, California — October 2025: add a presentation, program, or event photo." %}
+  {% include image-placeholder.html suggestion="Technology for Second Language Learning (TSLL) Conference, Ames, Iowa — November 2025: add a presentation, program, or event photo." %}
+  {% include image-placeholder.html suggestion="National Communication Association (NCA), Denver, Colorado — November 2025: add a presentation, program, or event photo." %}
+  {% include image-placeholder.html suggestion="Conference on College Composition and Communication (CCCC), Cleveland, Ohio — March 2026: add a presentation, program, or event photo." %}
+  {% include image-placeholder.html suggestion="Association for Business Communication (ABC), Baltimore, Maryland — October 2026: add a presentation, program, or event photo." %}
+  {% include image-placeholder.html suggestion="ACM International Conference on Design of Communication (SIGDOC), Saint Paul, Minnesota — October 2026: add a panel or event photo." %}
+  {% include image-placeholder.html suggestion="Association for Educational Communications and Technology (AECT), Chicago, Illinois — November 2026: add a presentation, program, or event photo." %}
+  {% include image-placeholder.html suggestion="Hawai'i International Conference on Education, Honolulu, Hawaii — January 2027: add a presentation, program, or event photo." %}
+</div>
+
+
 ## Links to Conference Presentations or Proceedings
 
 <div id="conference-materials" class="conference-list">
