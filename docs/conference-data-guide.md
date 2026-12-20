@@ -6,7 +6,9 @@ The Conferences & Scholarly Engagement page reads its map markers, participation
 
 - `conference`: official conference name.
 - `city` and `state`: conference location in the United States.
-- `year`: four-digit year.\n- `month`: month number from 1 (January) to 12 (December); the list sorts by year and month.\n- `status`: `Attended` for completed events or `Upcoming` for future events.
+- `year`: four-digit year.
+- `month`: month number from 1 (January) to 12 (December); the list sorts by year and month.
+- `status`: `Attended` for completed events or `Upcoming` for future events.
 - `presentationTitle`: talk, poster, panel, or proceedings title, when applicable.
 - `role`: your role (for example, presenter, panelist, attendee, or organizer).
 - `latitude` and `longitude`: decimal coordinates for the map pin. Current entries use approximate city-center coordinates since exact venue addresses were not supplied. Update them to venue coordinates when known; records without coordinates still appear in the lists.
@@ -23,6 +25,8 @@ This is a schema example only; it does not describe an actual conference or pres
     "city": "YOUR_CITY",
     "state": "YOUR_STATE",
     "year": 2025,
+    "month": 10,
+    "status": "Attended",
     "presentationTitle": "YOUR_PRESENTATION_TITLE",
     "role": "Your role",
     "latitude": null,

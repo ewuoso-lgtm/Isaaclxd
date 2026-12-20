@@ -141,7 +141,7 @@
 
   coordinates.forEach(({ record, index }) => {
     const marker = window.L.marker([Number(record.latitude), Number(record.longitude)], {
-      title: text(record.conference) + (year(record.year) ? " (" + year(record.year) + ")" : ""),
+      title: text(record.conference) + (dateLabel(record) ? " — " + dateLabel(record) : ""),
       alt: "Conference location: " + text(record.conference)
     }).addTo(map);
     const popup = document.createElement("div");
