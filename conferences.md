@@ -13,7 +13,7 @@ conference_map: true
 
 ## Interactive Conference Map
 
-Explore conference locations on the map. Select a marker to view conference details and jump to its participation entry. Locations appear when verified coordinates are added to the conference records.
+Explore conference locations on the map. Select a marker to view the conference name, month, and participation status, or jump to its participation entry. Pins mark approximate city centers because exact venue addresses were not provided.
 
 <div id="conference-map" class="conference-map" role="region" aria-label="Interactive map of conference locations in the United States">
   <p class="conference-map__fallback">The map requires JavaScript. Conference details are also listed below.</p>

@@ -21,6 +21,18 @@
     const number = Number(value);
     return Number.isInteger(number) && number >= 1000 && number <= 9999 ? number : null;
   };
+  const month = (value) => {
+    const number = Number(value);
+    return Number.isInteger(number) && number >= 1 && number <= 12 ? number : null;
+  };
+  const dateLabel = (record) => {
+    const monthNumber = month(record.month);
+    const yearNumber = year(record.year);
+    if (!yearNumber) return "";
+    if (!monthNumber) return String(yearNumber);
+    return new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" })
+      .format(new Date(Date.UTC(yearNumber, monthNumber - 1, 1)));
+  };
   const safeUrl = (value) => {
     try {
       const url = new URL(value, window.location.href);
@@ -39,7 +51,8 @@
     : [];
   const indexed = records.map((record, index) => ({ record: record || {}, index }))
     .filter(({ record }) => text(record.conference))
-    .sort((a, b) => (year(a.record.year) || 0) - (year(b.record.year) || 0));
+    .sort((a, b) => (year(a.record.year) || 0) - (year(b.record.year) || 0)
+      || (month(a.record.month) || 0) - (month(b.record.month) || 0));
 
   const make = (tag, className, content) => {
     const element = document.createElement(tag);
@@ -62,14 +75,15 @@
       const article = make("article", "conference-entry");
       article.id = "conference-record-" + index;
       const heading = make("h3", "", text(record.conference));
-      const entryYear = year(record.year);
-      if (entryYear) heading.appendChild(document.createTextNode(" (" + entryYear + ")"));
+      const date = dateLabel(record);
+      if (date) heading.appendChild(document.createTextNode(" — " + date));
       article.appendChild(heading);
       const details = make("dl", "conference-entry__details");
       const place = locationLabel(record);
       const presentation = text(record.presentationTitle);
       const role = text(record.role);
-      [[ "Location", place ], [ "Presentation", presentation ], [ "Role", role ]].forEach(([label, value]) => {
+      const status = text(record.status);
+      [[ "When", dateLabel(record) ], [ "Status", status ], [ "Location", place ], [ "Presentation", presentation ], [ "Role", role ]].forEach(([label, value]) => {
         if (!value) return;
         details.appendChild(make("dt", "", label));
         details.appendChild(make("dd", "", value));
@@ -131,10 +145,12 @@
       alt: "Conference location: " + text(record.conference)
     }).addTo(map);
     const popup = document.createElement("div");
-    const title = make("strong", "", text(record.conference) + (year(record.year) ? " (" + year(record.year) + ")" : ""));
+    const date = dateLabel(record);
+    const title = make("strong", "", text(record.conference) + (date ? " — " + date : ""));
     popup.appendChild(title);
     const place = locationLabel(record);
     if (place) popup.appendChild(make("p", "", place));
+    if (text(record.status)) popup.appendChild(make("p", "conference-map__marker-status", text(record.status)));
     if (text(record.presentationTitle)) popup.appendChild(make("p", "", text(record.presentationTitle)));
     if (text(record.role)) popup.appendChild(make("p", "", text(record.role)));
     const jump = make("a", "", "View participation details");
@@ -142,6 +158,12 @@
     popup.appendChild(jump);
     marker.bindPopup(popup);
   });
+  if (coordinates.length > 1) {
+    const bounds = window.L.latLngBounds(coordinates.map(({ record }) => [Number(record.latitude), Number(record.longitude)]));
+    map.fitBounds(bounds, { padding: [24, 24], maxZoom: 5 });
+  } else if (coordinates.length === 1) {
+    map.setView([Number(coordinates[0].record.latitude), Number(coordinates[0].record.longitude)], 5);
+  }
 
   if (statusNode) {
     if (!indexed.length) {
@@ -151,7 +173,7 @@
     } else if (coordinates.length < indexed.length) {
       statusNode.textContent = coordinates.length + " conference location(s) shown. Add verified coordinates for the remaining records.";
     } else {
-      statusNode.textContent = coordinates.length + " conference location(s) shown. Select a marker for details.";
+      statusNode.textContent = coordinates.length + " conference location(s) shown. City-center pins are approximate; select a marker for details.";
     }
   }
 })();

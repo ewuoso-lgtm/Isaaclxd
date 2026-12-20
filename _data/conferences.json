@@ -1,1 +1,106 @@
-[]
+[
+  {
+    "conference": "Association for Business Communication (ABC)",
+    "city": "Long Beach",
+    "state": "California",
+    "year": 2025,
+    "month": 10,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 33.77005,
+    "longitude": -118.19374,
+    "materials": []
+  },
+  {
+    "conference": "Technology for Second Language Learning (TSLL) Conference",
+    "city": "Ames",
+    "state": "Iowa",
+    "year": 2025,
+    "month": 11,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 42.02513,
+    "longitude": -93.61528,
+    "materials": []
+  },
+  {
+    "conference": "National Communication Association (NCA)",
+    "city": "Denver",
+    "state": "Colorado",
+    "year": 2025,
+    "month": 11,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 39.7392,
+    "longitude": -104.9903,
+    "materials": []
+  },
+  {
+    "conference": "Conference on College Composition and Communication (CCCC)",
+    "city": "Cleveland",
+    "state": "Ohio",
+    "year": 2026,
+    "month": 3,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 41.4993,
+    "longitude": -81.6944,
+    "materials": []
+  },
+  {
+    "conference": "Association for Business Communication (ABC)",
+    "city": "Baltimore",
+    "state": "Maryland",
+    "year": 2026,
+    "month": 10,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 39.2925,
+    "longitude": -76.6154,
+    "materials": []
+  },
+  {
+    "conference": "ACM International Conference on Design of Communication (SIGDOC)",
+    "city": "Saint Paul",
+    "state": "Minnesota",
+    "year": 2026,
+    "month": 10,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 44.9478,
+    "longitude": -93.1039,
+    "materials": []
+  },
+  {
+    "conference": "Association for Educational Communications and Technology (AECT)",
+    "city": "Chicago",
+    "state": "Illinois",
+    "year": 2026,
+    "month": 11,
+    "status": "Attended",
+    "presentationTitle": "",
+    "role": "Attendee",
+    "latitude": 41.8817,
+    "longitude": -87.6266,
+    "materials": []
+  },
+  {
+    "conference": "Hawai'i International Conference on Education",
+    "city": "Honolulu",
+    "state": "Hawaii",
+    "year": 2027,
+    "month": 1,
+    "status": "Upcoming",
+    "presentationTitle": "",
+    "role": "",
+    "latitude": 21.30333,
+    "longitude": -157.85722,
+    "materials": []
+  }
+]
